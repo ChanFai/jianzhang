@@ -75,4 +75,8 @@ flutter analyze
 flutter test
 ```
 
+## 开源许可
+
+本项目采用 [MIT License](LICENSE)。你可以自由使用、修改和分发，但需要保留原始版权和许可声明。
+
 当前版本：`1.0.0`
